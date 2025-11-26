@@ -1,0 +1,11 @@
+import React from "react";
+
+const Loader = () => {
+  return (
+    <div className="flex justify-center items-center">
+      <div className="w-20 h-20 border-2 border-opacity-20 border-blue-500 rounded-b-full animate-spin" />
+    </div>
+  );
+}; //time 31.43
+
+export default Loader;
